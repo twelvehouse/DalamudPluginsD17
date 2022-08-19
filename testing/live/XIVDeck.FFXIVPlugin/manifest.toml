@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/KazWolfe/XIVDeck.git"
-commit = "db01e0eccae2f26daafeccda66eb70adf66610e7"
+commit = "830f4668b85b3ffdbd4a4b726f9e62755ef3ef0f"
 owners = [
     "KazWolfe",
 ]
