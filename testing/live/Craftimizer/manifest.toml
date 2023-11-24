@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://git.camora.dev/asriel/craftimizer.git"
-commit = "a5033463ec4b9eccb39aab4daa6c2f5a259025f9"
+commit = "81d650900817fd841e07b1fe5ba08c8bc0b7ad44"
 owners = [ "WorkingRobot" ]
 project_path = "Craftimizer"
