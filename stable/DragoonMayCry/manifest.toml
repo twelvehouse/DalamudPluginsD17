@@ -1,0 +1,8 @@
+[plugin]
+repository = "https://github.com/Felscream/DragoonMayCry.git"
+commit = "9c07689868cb58f74ff1a794852921f07d358523"
+owners = ["Felscream"]
+project_path = "DragoonMayCry"
+changelog = '''
+Stable release
+'''
