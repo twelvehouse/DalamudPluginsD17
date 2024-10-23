@@ -1,6 +1,6 @@
 [plugin]
 repository = "https://github.com/isaiahcat/QuestTracker.git"
-commit = "e65ef081f44c9570dd7c4e273444158de9ed6192"
+commit = "2ed4eb1621572cebfbea5ed11212bdb88d2cee20"
 owners = ["isaiahcat"]
 project_path = "QuestTracker"
-changelog = "Bug fixes, update icon"
+changelog = "Initial stable release, added images to description"
