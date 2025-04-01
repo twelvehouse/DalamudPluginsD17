@@ -1,0 +1,7 @@
+[plugin]
+repository = "https://github.com/MistralsA/HotbarBackup.git"
+commit = "5cb65d6053b256968f13f926628d9c2ae8092344"
+owners = [
+  "MistralsA"
+]
+project_path = "HotbarBackup"
