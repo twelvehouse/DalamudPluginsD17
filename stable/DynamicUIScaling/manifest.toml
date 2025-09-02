@@ -1,0 +1,8 @@
+[plugin]
+repository = "https://github.com/HybridEidolon/eid-ffxiv-plugins.git"
+commit = "dee0d1464ac2bbe20f80a520c0f1a3909f5c6b9d"
+owners = ["HybridEidolon"]
+project_path = "DynamicUIScaling"
+changelog = """\
+Update to API 13.1.0 (7.31). Stable release
+"""
