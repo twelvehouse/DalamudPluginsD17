@@ -1,5 +1,5 @@
 [plugin]
 repository = "https://github.com/Zeffuro/StatusTimers.git"
-commit = "cb8432fb6f45ab4f4db5c995fc48ec9487c87eb9"
+commit = "14063315a42f6e0fc5f2de679148d398bfe74c20"
 owners = ["Zeffuro"]
 project_path = "StatusTimers"
