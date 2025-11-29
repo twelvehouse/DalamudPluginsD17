@@ -1,8 +1,8 @@
 [plugin]
 repository = "https://github.com/Sohtoren/Altoholic.git"
-commit = "713cdc7885a389a9df27eaf050f306662d8d16f0"
+commit = "38c5278a73afbbe1e50db4992b1d8a3ed83645f4"
 owners = ["Sohtoren"]
 project_path = "Altoholic"
 changelog = """\
-- **Progress**: Fix cost value of wind-up hobgoblin and onslaught orchestrion roll
+- **General**: Fix dye cube colors. Remove Litedb migration. Bump to 1.0.0 for stable release
 """
